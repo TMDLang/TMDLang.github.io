@@ -3,7 +3,6 @@ site_description: 讓心中的旋律，透過簡單的文字，成為第一個�
 site_author: TMD Contributors
 site_url: https://tmdlang.github.io/
 copyright: Released under the MIT License. In memory of Chen, Chih-Han / aguai (阿怪, 1974–2019)
-# repo_url: https://github.com/tmdlang/
 
 theme:
   name: material
@@ -61,32 +60,33 @@ markdown_extensions:
 nav:
   - 關於 TMD: index.md
   - "在瀏覽器中撰寫 TMD":
-    - TMD Studio: tmd_studio.md
-    - Web MCP 設定: web_mcp.md
+      - TMD Studio: tmd_studio.md
+      - Web MCP 設定: web_mcp.md
   - "在本機環境撰寫 TMD":
-    - VS Code 套件: vscode.md
-    - CLI 工具: cli.md
+      - VS Code 套件: vscode.md
+      - CLI 工具: cli.md
   - "用 TMD 創作":
-    - AI 協同寫歌: ai_agent.md
-    - 動機與變奏: motif_variation.md
-    - 創作大型作品: epic_composing.md
-    - 後期製作: production_workflow.md
-    - 演算法生成音樂: algorithmic_music.md
-    - 更多奇思妙想: creative_experiments.md
+      - AI 協同寫歌: ai_agent.md
+      - 動機與變奏: motif_variation.md
+      - 創作大型作品: epic_composing.md
+      - 後期製作: production_workflow.md
+      - 演算法生成音樂: algorithmic_music.md
+      - 更多奇思妙想: creative_experiments.md
   - "範例":
-    - "遊戲音樂—勇者之旅": example_journey.md
-    - "二部合唱": example_choir.md
-    - "兒歌—點蟲蟲": example_children_song.md
-    - "組曲": example_kogakko_shoka_grade3_chamber_suite.md
-    - "為失傳的歌曲重新譜曲": example_new_first_army.md
-    - "專案主題曲 — Legacy": example_legacy.md
-    - "交響詩": example_symphony.md
+      - "遊戲音樂—勇者之旅": example_journey.md
+      - "二部合唱": example_choir.md
+      - "兒歌—點蟲蟲": example_children_song.md
+      - "組曲": example_kogakko_shoka_grade3_chamber_suite.md
+      - "為失傳的歌曲重新譜曲": example_new_first_army.md
+      - "專案主題曲 — Legacy": example_legacy.md
+      - "交響詩": example_symphony.md
   - 歌曲分析器: inspector.md
   - 語法規格: syntax.md
   - 常見問答: faq.md
   - 開發者指南: developer.md
   - 連結:
-    - GitHub: https://github.com/tmdlang/
-    - "TMD Studio": https://tmdlang.github.io/Tmd-TS/
+      - GitHub: https://github.com/tmdlang/
+      - "TMD Studio": https://tmdlang.github.io/Tmd-TS/
   - 相關計畫:
-    - "Re:Shoka - 日治時期臺灣公學校與小學校唱歌教材數位重建計畫": https://tmdlang.github.io/reshoka/
+      - "Re:shoka - 日治時期臺唱歌教材重建": https://tmdlang.github.io/reshoka/
+      - "Re:changge -  民國歌謠重建": https://tmdlang.github.io/rechangge/

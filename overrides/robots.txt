@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://tmdlang.github.io/sitemap.xml
 Sitemap: https://tmdlang.github.io/reshoka/sitemap.xml
+Sitemap: https://tmdlang.github.io/rechangge/sitemap.xml
