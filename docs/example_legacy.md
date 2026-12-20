@@ -11,6 +11,8 @@ Your browser does not support the audio element.
 - [在 TMD Studio 中開啟](https://tmdlang.github.io/Tmd-TS/?gist=8e3ea15434da2fc4ea758908d806fe2f)
 - [在 Gist 中查看](https://gist.github.com/8e3ea15434da2fc4ea758908d806fe2f)
 
+<iframe id="score-iframe" width="100%" height="394" src="https://musescore.com/user/94273264/scores/42123759/embed" frameborder="0" allowfullscreen allow="autoplay; fullscreen"></iframe><span><a href="https://musescore.com/user/94273264/scores/42123759/s/eTrA9c" target="_blank">legacy</a> by <a href="https://musescore.com/user/94273264">zonble</a></span>
+
 ```text
 [verse 1]
 多希望能夠

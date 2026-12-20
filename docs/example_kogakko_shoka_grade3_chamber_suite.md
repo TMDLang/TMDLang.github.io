@@ -6,6 +6,11 @@
 
 ## 成品
 
+
+<audio src="kogakko_shoka_grade3_chamber_suite_cover.m4a" controls>
+Your browser does not support the audio element.
+</audio>
+
 <audio src="kogakko_shoka_grade3_chamber_suite.mp3" controls>
 Your browser does not support the audio element.
 </audio>
